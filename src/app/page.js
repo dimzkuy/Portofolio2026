@@ -1257,7 +1257,7 @@ export default function Home() {
               {/* # CTAs */}
               <div className="flex items-center gap-3 sm:gap-4">
                 <a
-                  href="https://drive.google.com/file/d/1_F3S1_g6wIXd8agTGiNBtAq7PJPLUjCS/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1dKbMBEx-jS5XdsPe1yRmd0hhVBmHch8p/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3.5 sm:px-10 sm:py-4 text-sm sm:text-label-lg uppercase tracking-wider whitespace-nowrap transition-all hover:translate-x-[1px] hover:translate-y-[1px]"
