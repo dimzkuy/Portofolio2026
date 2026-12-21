@@ -63,6 +63,123 @@ export const PROJECTS = [
       ID: "UI Diagnosis Pertanian • Konsol Inferensi Neural",
     },
   },
+
+  {
+    id: "kostly",
+    title: "Kostly",
+    year: "2026",
+    featured: true,
+    badge: "Personal Project",
+    image: "/assets/projects/kostly thumb.png",
+    github: "https://github.com/dimzkuy/kostly",
+    demo: null,
+    tags: ["React Native", "Expo", "Go", "PostgreSQL", "Firebase", "Supabase"],
+
+    description: {
+      EN: "A boarding house rental management application that connects property owners and tenants through a centralized platform.",
+      ID: "Aplikasi manajemen penyewaan kos yang menghubungkan pemilik properti dan penyewa melalui satu platform terpusat."
+    },
+
+    overview: {
+      EN: "Kostly is a boarding house rental management system designed to help property owners manage their properties and bookings while providing tenants with a dedicated platform to explore properties and submit rental requests. The system uses a Go backend as the sole access layer for authentication-sensitive operations and data services.",
+      ID: "Kostly adalah sistem manajemen penyewaan kos yang dirancang untuk membantu pemilik mengelola properti dan pemesanan, sekaligus menyediakan platform bagi penyewa untuk menjelajahi properti dan mengajukan penyewaan. Sistem ini menggunakan backend Go sebagai satu-satunya lapisan akses untuk operasi autentikasi dan layanan data."
+    },
+
+    objectives: {
+      EN: [
+        "Provide role-based experiences for property owners and tenants.",
+        "Enable property owners to manage property details, facilities, room settings, and photos.",
+        "Implement a rental booking workflow between tenants and property owners.",
+        "Centralize authentication, authorization, and data access through a Go backend."
+      ],
+      ID: [
+        "Menyediakan pengalaman aplikasi berdasarkan peran pemilik properti dan penyewa.",
+        "Memungkinkan pemilik mengelola detail properti, fasilitas, pengaturan kamar, dan foto.",
+        "Mengimplementasikan alur pemesanan sewa antara penyewa dan pemilik properti.",
+        "Memusatkan autentikasi, otorisasi, dan akses data melalui backend Go."
+      ]
+    },
+
+    contribution: {
+      EN: "Independently developed the application end to end, covering the React Native and Expo frontend, Go REST API, PostgreSQL database design, Firebase Authentication integration, and Supabase Storage integration. Implemented the backend as the sole access layer for protected data and storage operations.",
+      ID: "Mengembangkan aplikasi secara mandiri dari awal hingga akhir, mencakup frontend React Native dan Expo, REST API Go, perancangan database PostgreSQL, integrasi Firebase Authentication, serta Supabase Storage. Mengimplementasikan backend sebagai satu-satunya lapisan akses untuk operasi data dan penyimpanan yang terlindungi."
+    },
+
+    highlights: {
+      EN: [
+        "Developed role-based application flows for OWNER and TENANT accounts.",
+        "Built property management features covering property details, facilities, room settings, and photo uploads.",
+        "Implemented the end-to-end rental booking workflow.",
+        "Integrated Firebase Authentication with backend-side token verification and profile resolution.",
+        "Configured private Supabase Storage access through the Go backend."
+      ],
+      ID: [
+        "Mengembangkan alur aplikasi berbasis peran untuk akun OWNER dan TENANT.",
+        "Membangun fitur pengelolaan properti yang mencakup detail properti, fasilitas, pengaturan kamar, dan unggah foto.",
+        "Mengimplementasikan alur pemesanan sewa dari awal hingga akhir.",
+        "Mengintegrasikan Firebase Authentication dengan verifikasi token dan resolusi profil di sisi backend.",
+        "Mengonfigurasi akses Supabase Storage privat melalui backend Go."
+      ]
+    },
+
+    techStack: [
+      {
+        name: "React Native",
+        iconKey: "siReact",
+        role: {
+          EN: "Cross-platform Mobile Application",
+          ID: "Aplikasi Mobile Lintas Platform"
+        }
+      },
+      {
+        name: "Expo",
+        iconKey: "siExpo",
+        role: {
+          EN: "Mobile Development & Application Routing",
+          ID: "Pengembangan Mobile & Routing Aplikasi"
+        }
+      },
+      {
+        name: "Go",
+        iconKey: "siGo",
+        role: {
+          EN: "Backend REST API & Business Logic",
+          ID: "REST API Backend & Logika Bisnis"
+        }
+      },
+      {
+        name: "PostgreSQL",
+        iconKey: "siPostgresql",
+        role: {
+          EN: "Relational Database",
+          ID: "Database Relasional"
+        }
+      },
+      {
+        name: "Firebase",
+        iconKey: "siFirebase",
+        role: {
+          EN: "Authentication & Identity Verification",
+          ID: "Autentikasi & Verifikasi Identitas"
+        }
+      },
+      {
+        name: "Supabase",
+        iconKey: "siSupabase",
+        role: {
+          EN: "Private Object Storage",
+          ID: "Penyimpanan Objek Privat"
+        }
+      }
+    ],
+
+    gallery: [],
+
+    placeholderText: {
+      EN: "Boarding House Management • Property & Booking",
+      ID: "Manajemen Penyewaan Kos • Properti & Pemesanan"
+    }
+  },
   {
     id: "crop-care",
     title: "Crop-Care",
@@ -129,7 +246,7 @@ export const PROJECTS = [
     id: "workgank",
     title: "Workgank Industry",
     year: "2024",
-    featured: true,
+    featured: false,
     badge: "College Project",
     image: "/assets/projects/Workgank.png",
     github: null,
