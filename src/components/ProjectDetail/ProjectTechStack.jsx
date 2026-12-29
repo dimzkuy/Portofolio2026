@@ -18,6 +18,11 @@ import {
   SiFlask,
   SiHtml5,
   SiCss,
+  SiReact,
+  SiExpo,
+  SiGo,
+  SiPostgresql,
+  SiSupabase,
 } from "react-icons/si";
 
 const ICONS = {
@@ -38,6 +43,11 @@ const ICONS = {
   siFlask: SiFlask,
   siHtml5: SiHtml5,
   siCss: SiCss,
+  siReact: SiReact,
+  siExpo: SiExpo,
+  siGo: SiGo,
+  siPostgresql: SiPostgresql,
+  siSupabase: SiSupabase,
 };
 
 // Chip tag matching the home section TechTag style
