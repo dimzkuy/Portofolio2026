@@ -52,7 +52,7 @@ const CONTENT = {
       title: "FEATURED PROJECTS",
       placeholder: "[ SCREENSHOT PLACEHOLDER ]",
       contributionTitle: "My Contribution",
-      githubBtn: "[ GitHub Repo ]",
+      githubBtn: "[ GitHub Repository ]",
       demoBtn: "[ Live Demo ]",
       viewDetailsBtn: "[ View Details ]",
     },

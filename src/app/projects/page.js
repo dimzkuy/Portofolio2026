@@ -6,7 +6,7 @@ import Link from "next/link";
 import { getProjectsByLang, PROJECT_ICONS } from "@/data/projects";
 
 const subscribeLang = (callback) => {
-  if (typeof window === "undefined") return () => {};
+  if (typeof window === "undefined") return () => { };
   window.addEventListener("storage", callback);
   window.addEventListener("portfolio-lang-change", callback);
   return () => {
@@ -33,7 +33,7 @@ const LABELS = {
     backBtn: "Home",
     placeholder: "[ SCREENSHOT PLACEHOLDER ]",
     contributionTitle: "My Contribution",
-    githubBtn: "[ GitHub Repo ]",
+    githubBtn: "[ GitHub Repository ]",
     demoBtn: "[ Live Demo ]",
     viewDetailsBtn: "[ View Details ]",
   },
