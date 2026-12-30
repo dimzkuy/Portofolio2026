@@ -186,6 +186,21 @@ export default function ProjectDetailView({ slug, initialProject, extraGallery =
 
           {/* Action CTAs */}
           <div className="flex items-center flex-wrap gap-3 mt-6">
+            {project.demo && (
+              <a
+                href={project.demo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-3 text-label-sm uppercase tracking-wider font-bold transition-all hover:translate-x-[1px] hover:translate-y-[1px] bg-white text-[#242120]"
+                style={{
+                  border: "1.5px solid #3D1106",
+                  boxShadow: "3px 3px 0px 0px #3D1106",
+                }}
+              >
+                <span>{isId ? "Demo Langsung" : "Live Demo"}</span>
+              </a>
+            )}
+
             {project.github && (
               <a
                 href={project.github}
@@ -200,22 +215,6 @@ export default function ProjectDetailView({ slug, initialProject, extraGallery =
                 }}
               >
                 <span>{isId ? "Repositori GitHub" : "GitHub Repository"}</span>
-              </a>
-            )}
-
-            {project.demo && (
-              <a
-                href={project.demo}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 text-label-sm uppercase tracking-wider font-bold transition-all hover:translate-x-[1px] hover:translate-y-[1px] bg-white text-[#242120]"
-                style={{
-                  border: "1.5px solid #3D1106",
-                  boxShadow: "3px 3px 0px 0px #3D1106",
-                }}
-              >
-                <span>{isId ? "Demo Langsung" : "Live Demo"}</span>
-                <span className="material-symbols-outlined" style={{ fontSize: 14 }}>north_east</span>
               </a>
             )}
           </div>

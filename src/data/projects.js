@@ -372,7 +372,7 @@ export const PROJECTS = [
     badge: "College Project",
     image: "/assets/projects/CinemaBook-Pemesanan Tiket Bioskop.png",
     github: "https://github.com/dimzkuy/CLO4_TB_KPL",
-    demo: null,
+    demo: "https://moviebooking-umber.vercel.app",
     tags: ["Python", "Flask", "HTML", "CSS", "JavaScript"],
     description: {
       EN: "A web-based movie ticket booking application developed to provide users with a streamlined experience for browsing movies and managing ticket reservations.",

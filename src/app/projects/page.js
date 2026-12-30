@@ -208,6 +208,17 @@ function ProjectCard({ project, icon, labels }) {
               className="flex items-center gap-4 mt-4 pt-3"
               style={{ borderTop: "1px solid rgba(61,17,6,0.2)" }}
             >
+              {project.demo && (
+                <a
+                  href={project.demo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center text-label-sm uppercase tracking-wider font-bold transition-colors hover:text-[#3D1106]"
+                  style={{ color: "#242120" }}
+                >
+                  <span>{labels.demoBtn}</span>
+                </a>
+              )}
               {project.github && (
                 <a
                   href={project.github}
@@ -217,18 +228,6 @@ function ProjectCard({ project, icon, labels }) {
                   style={{ color: "#242120" }}
                 >
                   <span>{labels.githubBtn}</span>
-                </a>
-              )}
-              {project.demo && (
-                <a
-                  href={project.demo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-label-sm uppercase tracking-wider font-bold transition-colors hover:text-[#3D1106]"
-                  style={{ color: "#242120" }}
-                >
-                  <span>{labels.demoBtn}</span>
-                  <span className="material-symbols-outlined" style={{ fontSize: 14 }}>north_east</span>
                 </a>
               )}
             </div>
